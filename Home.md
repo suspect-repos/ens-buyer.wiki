@@ -2,6 +2,7 @@ Welcome to the ens-buyer wiki!
 
 https://api.github.com/users/pyro0
 
+```
 {
 login: "pyro0",
 id: 29803278,
@@ -35,3 +36,4 @@ following: 0,
 created_at: "2017-06-30T18:12:17Z",
 updated_at: "2017-09-18T20:47:35Z"
 }
+```
